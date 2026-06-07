@@ -16,7 +16,9 @@ Understanding where Nginx, AWS Load Balancers, and backend services fit into the
 
 # What is Nginx?
 
-Nginx is a high-performance web server and reverse proxy server.
+Nginx (pronounced Engine-X) is a high-performance web server, reverse proxy server, load balancer, and HTTP cache designed to efficiently handle large numbers of concurrent client connections.
+
+It is commonly used as an intermediary layer between clients and application servers to improve performance, scalability, security, and reliability.
 
 It can perform multiple roles:
 
